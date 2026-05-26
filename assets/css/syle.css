@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+}
+
+.header{
+
+    grid-area: header;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3em;
+    font-size: 1.5em;
+font-variant: small-caps;
+
+}
+.menu{
+    grid-area: menu;
+    background-color: beige;
+    display: flex;
+flex-direction: column;
+gap: 10px;
+font-size:1.5em ;
+text-align: center;
+padding-top: 40px;
+  min-height: 100vh;
+}
+
+.main{
+    grid-area: main;
+    background-color: blanchedalmond;
+      min-height: 100vh;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      padding-left: 30px;
+      display: grid;
+      gap: 20px;
+      grid-template-areas: 
+      "a b c"
+      "d e f";   
+}
+.footer{
+    grid-area: footer;
+   background-color: rgb(223, 250, 237);
+   height: 2em;
+   font-size: 1.5em;
+   text-align: center;
+  padding-top: 10px;
+}
+
+.div-container{
+ min-height: 100vh;
+    display: grid;
+ grid-template-areas: 
+ "header header"
+ "menu main"
+ "footer footer"; 
+}
+
+.card1{
+border: 1px solid gray;
+width: 15em;
+height: 19em;
+text-align: center;
+font-size: 1.5em;
+grid-area: a;
+
+}
+
+.card-img-top{
+    width: 14em;
+    height: 15em;   
+}
+
+.boton{
+background-color: #0b0ff8;
+color: white;
+width: 18em;
+height: 2em;
+font-size: 0.8em;
+
+}
+.card2{
+border: 1px solid gray;
+width: 15em;
+height: 19em;
+text-align: center;
+font-size: 1.5em;
+grid-area: b;
+}
+.card3{
+border: 1px solid gray;
+width: 15em;
+height: 19em;
+text-align: center;
+font-size: 1.5em;
+grid-area: c;
+}
+
+.card4{
+border: 1px solid gray;
+width: 15em;
+height: 19em;
+text-align: center;
+font-size: 1.5em;
+grid-area: d;
+}
